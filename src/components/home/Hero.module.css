@@ -1,0 +1,59 @@
+.hero {
+    height: 600px;
+    background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 26, 65, 0.9) 0%, rgba(0, 26, 65, 0.4) 100%);
+    /* Navy overlay */
+}
+
+.content {
+    max-width: 600px;
+    padding-top: var(--spacing-3xl);
+}
+
+.title {
+    font-size: 56px;
+    font-weight: 800;
+    margin-bottom: var(--spacing-lg);
+    line-height: 1.1;
+}
+
+.highlight {
+    color: white;
+    /* Or maybe accentuate if needed, but white is clean on navy */
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 40px;
+    }
+
+    .hero {
+        height: 500px;
+    }
+}

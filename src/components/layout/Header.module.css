@@ -1,0 +1,73 @@
+.header {
+    height: var(--header-height);
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.nav {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .nav {
+        display: block;
+    }
+}
+
+.navList {
+    display: flex;
+    gap: var(--spacing-xl);
+    list-style: none;
+}
+
+.navLink {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--color-primary);
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.navLink:hover {
+    color: var(--color-accent);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-light);
+}
+
+.loginLink:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.divider {
+    color: var(--color-border);
+}
